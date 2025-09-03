@@ -1,0 +1,25 @@
+* {
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.menu ul li:hover {
+    color: red;
+    cursor: pointer;
+}
+
+.line {
+    width: 100px;
+    height: 3px;
+}
+
+.lorem {
+    color: grey;
+}
+
+li {
+    cursor: pointer;
+}
+
+.vaishnavi {
+    margin-top: 100px;
+}
